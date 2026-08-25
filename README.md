@@ -47,6 +47,8 @@ The analysis includes:
 - Social security coverage is considerably higher in urban areas than in rural areas.
 - The analysis finds persistent differences in access across employment and socio-economic groups.
 
+  ![Social Security Coverage](figures/social_security_coverage.png)
+
 ## Model Performance
 
 The logistic regression model achieved:
